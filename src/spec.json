@@ -1,0 +1,271 @@
+{
+  "title": "Catalogo dei corsi di formazione interna",
+  "description": "Consulta i corsi disponibili, verifica date e posti e registra nuove proposte formative.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "catalogo-corsi",
+      "title": "Catalogo corsi",
+      "description": "Corsi interni organizzati per categoria, con docente, date e disponibilità.",
+      "metrics": [
+        {
+          "label": "Corsi attivi",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "74"
+        },
+        {
+          "label": "Categorie",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Riva",
+          "12/06/2026",
+          "12"
+        ],
+        [
+          "Strumenti per i dati",
+          "Digitale",
+          "Vela Neri",
+          "15/06/2026",
+          "8"
+        ],
+        [
+          "Accoglienza al pubblico",
+          "Servizi",
+          "Nubi Serra",
+          "18/06/2026",
+          "10"
+        ],
+        [
+          "Gestione dei progetti",
+          "Organizzazione",
+          "Timo Valli",
+          "19/06/2026",
+          "6"
+        ],
+        [
+          "Fogli di calcolo pratici",
+          "Digitale",
+          "Mira Lodi",
+          "22/06/2026",
+          "14"
+        ],
+        [
+          "Comunicazione accessibile",
+          "Comunicazione",
+          "Lumo Riva",
+          "24/06/2026",
+          "9"
+        ],
+        [
+          "Progettare riunioni efficaci",
+          "Organizzazione",
+          "Timo Valli",
+          "26/06/2026",
+          "7"
+        ],
+        [
+          "Orientamento ai servizi",
+          "Servizi",
+          "Nubi Serra",
+          "29/06/2026",
+          "8"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "calendario-formativo",
+      "title": "Calendario formativo",
+      "description": "Vista degli appuntamenti in aula e a distanza, ordinati per data.",
+      "metrics": [
+        {
+          "label": "Sessioni in programma",
+          "value": "8"
+        },
+        {
+          "label": "In aula",
+          "value": "4"
+        },
+        {
+          "label": "A distanza",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Data",
+        "Ora",
+        "Modalità",
+        "Luogo"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "12/06/2026",
+          "09:00",
+          "A distanza",
+          "Sala Lieve"
+        ],
+        [
+          "Strumenti per i dati",
+          "15/06/2026",
+          "10:00",
+          "In aula",
+          "Aula Vela"
+        ],
+        [
+          "Accoglienza al pubblico",
+          "18/06/2026",
+          "09:30",
+          "In aula",
+          "Sala Nube"
+        ],
+        [
+          "Gestione dei progetti",
+          "19/06/2026",
+          "14:00",
+          "A distanza",
+          "Aula virtuale"
+        ],
+        [
+          "Fogli di calcolo pratici",
+          "22/06/2026",
+          "09:00",
+          "In aula",
+          "Aula Lumo"
+        ],
+        [
+          "Comunicazione accessibile",
+          "24/06/2026",
+          "11:00",
+          "A distanza",
+          "Aula virtuale"
+        ],
+        [
+          "Progettare riunioni efficaci",
+          "26/06/2026",
+          "14:30",
+          "In aula",
+          "Sala Timo"
+        ],
+        [
+          "Orientamento ai servizi",
+          "29/06/2026",
+          "10:00",
+          "A distanza",
+          "Aula virtuale"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Data",
+        "Ora",
+        "Modalità",
+        "Luogo"
+      ]
+    },
+    {
+      "id": "docenti-interni",
+      "title": "Docenti interni",
+      "description": "Elenco dei docenti e delle competenze disponibili per la formazione.",
+      "metrics": [
+        {
+          "label": "Docenti attivi",
+          "value": "6"
+        },
+        {
+          "label": "Competenze",
+          "value": "6"
+        },
+        {
+          "label": "Corsi assegnati",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Docente",
+        "Competenza",
+        "Corsi assegnati",
+        "Prossima sessione"
+      ],
+      "rows": [
+        [
+          "Lumo Riva",
+          "Comunicazione",
+          "2",
+          "12/06/2026"
+        ],
+        [
+          "Vela Neri",
+          "Competenze digitali",
+          "1",
+          "15/06/2026"
+        ],
+        [
+          "Nubi Serra",
+          "Servizi al pubblico",
+          "2",
+          "18/06/2026"
+        ],
+        [
+          "Timo Valli",
+          "Organizzazione",
+          "2",
+          "19/06/2026"
+        ],
+        [
+          "Mira Lodi",
+          "Analisi dei dati",
+          "1",
+          "22/06/2026"
+        ],
+        [
+          "Sole Bruni",
+          "Accessibilità",
+          "1",
+          "24/06/2026"
+        ],
+        [
+          "Timo Valli",
+          "Facilitazione",
+          "1",
+          "26/06/2026"
+        ],
+        [
+          "Nubi Serra",
+          "Orientamento",
+          "1",
+          "29/06/2026"
+        ]
+      ],
+      "form": [
+        "Docente",
+        "Competenza",
+        "Corsi assegnati",
+        "Prossima sessione"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
